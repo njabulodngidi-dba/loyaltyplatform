@@ -1,0 +1,133 @@
+{
+  "typography": {
+    "headings": {
+      "font_family": "Outfit, sans-serif",
+      "weights": ["400", "700", "900"],
+      "usage": "Use for all headings (h1-h6), huge numbers, and landing page display text. Always track tighter for large sizes (tracking-tight)."
+    },
+    "body": {
+      "font_family": "'Be Vietnam Pro', sans-serif",
+      "weights": ["400", "500", "600"],
+      "usage": "Use for all UI text, buttons, inputs, and long-form content. High legibility focus."
+    },
+    "mono": {
+      "font_family": "'JetBrains Mono', monospace",
+      "usage": "Use for API keys, IDs, and code snippets in the admin panel."
+    }
+  },
+  "colors": {
+    "platform": {
+      "primary": "#0F172A",
+      "primary_foreground": "#F8FAFC",
+      "accent": "#3B82F6",
+      "accent_foreground": "#FFFFFF",
+      "background": "#F8FAFC",
+      "surface": "#FFFFFF",
+      "border": "#E2E8F0"
+    },
+    "tenant_defaults": {
+      "primary": "var(--tenant-primary, #0F172A)",
+      "secondary": "var(--tenant-secondary, #64748B)",
+      "accent": "var(--tenant-accent, #3B82F6)",
+      "background": "var(--tenant-background, #FFFFFF)"
+    },
+    "semantic": {
+      "success": "#10B981",
+      "warning": "#F59E0B",
+      "error": "#EF4444",
+      "info": "#3B82F6"
+    }
+  },
+  "visual_enhancers": {
+    "shadows": {
+      "card": "0 1px 2px 0 rgb(0 0 0 / 0.05)",
+      "floating": "0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)",
+      "glow": "0 0 20px -5px var(--tenant-primary)"
+    },
+    "radius": {
+      "default": "0.5rem",
+      "card": "1rem",
+      "button": "9999px"
+    },
+    "glassmorphism": {
+      "usage": "Use for mobile loyalty cards and sticky headers.",
+      "class": "bg-white/70 backdrop-blur-xl border-white/20"
+    }
+  },
+  "layout_strategies": {
+    "dashboard": {
+      "type": "Bento Grid (Mode B)",
+      "grid_cols": "grid-cols-1 md:grid-cols-4 lg:grid-cols-4",
+      "gap": "gap-4",
+      "rules": "High density. No jagged bottoms. Every pixel utilized."
+    },
+    "marketing": {
+      "type": "Swiss Grid (Mode A)",
+      "grid_cols": "grid-cols-1 md:grid-cols-12",
+      "gap": "gap-8",
+      "rules": "Asymmetry. Visual tension. Use large typography."
+    },
+    "mobile_customer": {
+      "type": "Stack",
+      "rules": "Full width cards. Large touch targets (min 44px). Bottom navigation."
+    }
+  },
+  "component_guidelines": {
+    "buttons": {
+      "styles": "Pill shaped for customer view, rounded-md for admin.",
+      "interaction": "Scale down on click (active:scale-95). Transition transform."
+    },
+    "cards": {
+      "admin": "Flat, 1px border, no shadow unless hovered.",
+      "customer": "High shadow, gradient backgrounds (digital wallet feel)."
+    },
+    "inputs": {
+      "styles": "Shadcn defaults but with h-11 for better touch targets on mobile."
+    },
+    "qr_scanner": {
+      "placement": "Prominent FAB or Top Bar on Mobile Admin view."
+    }
+  },
+  "image_urls": {
+    "backgrounds": [
+      {
+        "url": "https://images.unsplash.com/photo-1739063273526-7351dab915dd?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "category": "cafe_interior",
+        "description": "Modern cafe interior, good for demo company background"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1619284111834-34efc7051f0e?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "category": "car_wash_bg",
+        "description": "Car wash garage vibe, good for demo auto company"
+      }
+    ],
+    "ui_elements": [
+      {
+        "url": "https://images.unsplash.com/photo-1658674588166-a1f56b5a47d3?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "category": "reward_icon",
+        "description": "Gold trophy, use for 'Reward Earned' modal"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1617113692880-1709038e57e5?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "category": "business_owner",
+        "description": "Person holding tablet, use for landing page 'For Business' section"
+      }
+    ]
+  },
+  "universal_guidelines": [
+    "Do not use generic gradients. Use noise textures or solid colors.",
+    "Mobile views must hide sidebar and use bottom navigation or hamburger menu.",
+    "Animations: Use framer-motion for page transitions and card entry.",
+    "Multi-tenancy: Always wrap tenant-specific components in a ThemeProvider that reads from API.",
+    "Use 'sonner' for all toast notifications.",
+    "All interactive elements must have data-testid attributes."
+  ],
+  "instructions_to_main_agent": [
+    "Install 'qrcode.react' for QR generation.",
+    "Install 'react-qr-reader' or 'html5-qrcode' for scanning.",
+    "Use 'recharts' for the admin dashboard analytics.",
+    "For the Customer 'Loyalty Card', use a CSS-based design that mimics a credit card with a progress bar.",
+    "Implement a 'CompanyContext' to manage colors and logos globally.",
+    "Use 'lucide-react' for icons."
+  ]
+}
