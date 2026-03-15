@@ -19,6 +19,7 @@ import CustomerLogin from './pages/customer/Login';
 import CustomerCard from './pages/customer/Card';
 import CustomerHistory from './pages/customer/History';
 import CustomerRewards from './pages/customer/Rewards';
+import TestLogin from './pages/TestLogin';
 
 const ProtectedRoute = ({ children, allowedRoles, loginPath = "/login" }) => {
   const { user, loading } = useAuth();
@@ -44,6 +45,9 @@ function AppRoutes() {
   return (
     <CompanyProvider>
       <Routes>
+        {/* Test Login Route */}
+        <Route path="/test-login" element={<TestLogin />} />
+        
         {/* Platform Admin Routes */}
         <Route path="/admin/login" element={<PlatformAdminLogin />} />
         <Route
