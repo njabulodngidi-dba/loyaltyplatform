@@ -50,9 +50,9 @@ export default function PlatformAdminLogin() {
         <CardContent>
           <form onSubmit={handleSubmit} className="space-y-4">
             <div className="space-y-2">
-              <Label htmlFor="email" data-testid="admin-email-label">Email</Label>
+              <Label htmlFor="admin-email" data-testid="admin-email-label">Email</Label>
               <Input
-                id="email"
+                id="admin-email"
                 type="email"
                 placeholder="admin@example.com"
                 value={email}
@@ -62,9 +62,9 @@ export default function PlatformAdminLogin() {
               />
             </div>
             <div className="space-y-2">
-              <Label htmlFor="password" data-testid="admin-password-label">Password</Label>
+              <Label htmlFor="admin-password" data-testid="admin-password-label">Password</Label>
               <Input
-                id="password"
+                id="admin-password"
                 type="password"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}

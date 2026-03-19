@@ -46,9 +46,9 @@ export default function CompanyAdminLogin() {
         <CardContent>
           <form onSubmit={handleSubmit} className="space-y-4">
             <div className="space-y-2">
-              <Label htmlFor="email" data-testid="company-email-label">Email</Label>
+              <Label htmlFor="company-admin-email" data-testid="company-email-label">Email</Label>
               <Input
-                id="email"
+                id="company-admin-email"
                 type="email"
                 placeholder="manager@company.com"
                 value={email}
@@ -58,9 +58,9 @@ export default function CompanyAdminLogin() {
               />
             </div>
             <div className="space-y-2">
-              <Label htmlFor="password" data-testid="company-password-label">Password</Label>
+              <Label htmlFor="company-admin-password" data-testid="company-password-label">Password</Label>
               <Input
-                id="password"
+                id="company-admin-password"
                 type="password"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}

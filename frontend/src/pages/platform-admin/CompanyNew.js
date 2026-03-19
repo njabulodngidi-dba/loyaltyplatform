@@ -80,9 +80,9 @@ export default function PlatformAdminCompanyNew() {
             </CardHeader>
             <CardContent className="space-y-4">
               <div className="space-y-2">
-                <Label htmlFor="name" data-testid="company-name-label">Company Name</Label>
+                <Label htmlFor="company-name" data-testid="company-name-label">Company Name</Label>
                 <Input
-                  id="name"
+                  id="company-name"
                   value={formData.name}
                   onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                   placeholder="AutoCarWash"
@@ -92,9 +92,9 @@ export default function PlatformAdminCompanyNew() {
               </div>
 
               <div className="space-y-2">
-                <Label htmlFor="subdomain" data-testid="subdomain-label">Subdomain</Label>
+                <Label htmlFor="company-subdomain" data-testid="subdomain-label">Subdomain</Label>
                 <Input
-                  id="subdomain"
+                  id="company-subdomain"
                   value={formData.subdomain}
                   onChange={(e) => setFormData({ ...formData, subdomain: e.target.value.toLowerCase() })}
                   placeholder="autocarwash"

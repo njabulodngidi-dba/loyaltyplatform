@@ -46,9 +46,9 @@ export default function CustomerLogin() {
         <CardContent>
           <form onSubmit={handleSubmit} className="space-y-4">
             <div className="space-y-2">
-              <Label htmlFor="email" data-testid="customer-email-label">Email</Label>
+              <Label htmlFor="customer-email" data-testid="customer-email-label">Email</Label>
               <Input
-                id="email"
+                id="customer-email"
                 type="email"
                 placeholder="your@email.com"
                 value={email}
@@ -58,9 +58,9 @@ export default function CustomerLogin() {
               />
             </div>
             <div className="space-y-2">
-              <Label htmlFor="password" data-testid="customer-password-label">Password</Label>
+              <Label htmlFor="customer-password" data-testid="customer-password-label">Password</Label>
               <Input
-                id="password"
+                id="customer-password"
                 type="password"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}

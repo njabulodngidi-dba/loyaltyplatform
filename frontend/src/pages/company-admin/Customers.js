@@ -95,9 +95,9 @@ export default function CompanyAdminCustomers() {
               <form onSubmit={handleAddCustomer}>
                 <div className="space-y-4 py-4">
                   <div className="space-y-2">
-                    <Label htmlFor="name" data-testid="customer-name-label">Name *</Label>
+                    <Label htmlFor="customer-name" data-testid="customer-name-label">Name *</Label>
                     <Input
-                      id="name"
+                      id="customer-name"
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                       required
@@ -105,9 +105,9 @@ export default function CompanyAdminCustomers() {
                     />
                   </div>
                   <div className="space-y-2">
-                    <Label htmlFor="email" data-testid="customer-email-label">Email</Label>
+                    <Label htmlFor="customer-email-add" data-testid="customer-email-label">Email</Label>
                     <Input
-                      id="email"
+                      id="customer-email-add"
                       type="email"
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
@@ -115,18 +115,18 @@ export default function CompanyAdminCustomers() {
                     />
                   </div>
                   <div className="space-y-2">
-                    <Label htmlFor="phone" data-testid="customer-phone-label">Phone</Label>
+                    <Label htmlFor="customer-phone" data-testid="customer-phone-label">Phone</Label>
                     <Input
-                      id="phone"
+                      id="customer-phone"
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                       data-testid="customer-phone-input"
                     />
                   </div>
                   <div className="space-y-2">
-                    <Label htmlFor="birthday" data-testid="customer-birthday-label">Birthday</Label>
+                    <Label htmlFor="customer-birthday" data-testid="customer-birthday-label">Birthday</Label>
                     <Input
-                      id="birthday"
+                      id="customer-birthday"
                       type="date"
                       value={formData.birthday}
                       onChange={(e) => setFormData({ ...formData, birthday: e.target.value })}
